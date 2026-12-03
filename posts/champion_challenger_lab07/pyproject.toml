@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rmc-mlops-lab07-champion-challenger"
+version = "0.1.0"
+description = "Lab 07: comparacao offline pareada com evidencias do Lab 05"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2,<3", "numpy>=1.26", "matplotlib>=3.8", "ipykernel>=6,<8"]
+
+[tool.setuptools]
+py-modules = ["executar_lab07"]
